@@ -14,6 +14,8 @@ Main classes are: Snake - holds all the attributes of the snake, direction it mo
 
 Abstraction: base class sets the required methods for every game object and define methods that child classes must implement.
 Polymorphism: is shown through the draw() and effect() methods, where different classes use the same method names but perform different actions.
+Inheritance: is shown when classes inherit from other classes. For example, Snake and Food inherit from Entity, while Apple and GoldenApple inherit from Food. This allows child classes to reuse code from their parent classes.
+Encapsulation: is shown in the Snake class by using attributes such as _body, _dir, and _next_dir. These values are managed through class methods like move() and turn() instead of being changed directly from outside the class.
 
 Importance:Libraries used were ABC, random and tkinter
 Repository URL https://github.com/rsamsude/comp120_assignment3/                   
