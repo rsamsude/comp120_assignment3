@@ -5,5 +5,6 @@ Game Description: The goal of the game is to feed the snake and avoid crashing i
                     each time the snake eats food blocks. The user can also have a highscore. If the user loses the 
                     game they can start a new game simply by pressing "R" and the game will reset
                     
-Game rules: Fees the snake food and avoid crashing
+Game rules: Feeds the snake food and avoid crashing. The snake grows in size every block of food it eats
+            
                     
