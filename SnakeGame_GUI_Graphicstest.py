@@ -1,4 +1,4 @@
-#
+# Ruqayya S - Testing how to use tkinter to create the GUI window and graphics
 import tkinter as tk
 #import random
 
