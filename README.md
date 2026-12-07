@@ -12,5 +12,8 @@ Game ends ifthe wall or coils into itself.
 Controls: The arrow keys as well as "a" = left, "w" = up, "s" = down and "d" = right"r" = restart
 Main classes are: Snake - holds all the attributes of the snake, direction it moves and how much it growsFood - contains the attributes of the food, and subclass food typesGame class - holds the game attributes, self (snake), root is the game windowcols the number of columns in the game window, rows in the game screen
 
+Abstraction: base class sets the required methods for every game object and define methods that child classes must implement.
+Polymorphism: is shown through the draw() and effect() methods, where different classes use the same method names but perform different actions.
+
 Importance:Libraries used were ABC, random and tkinter
 Repository URL https://github.com/rsamsude/comp120_assignment3/                   
